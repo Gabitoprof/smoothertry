@@ -1,0 +1,17 @@
+{
+    "allMonsterHpBars": false,
+    "atlasFogOff": false,
+    "autoLootEnabled": false,
+    "autoLootIgnoreOwnDrops": true,
+    "autoLootMaxAttempts": 3,
+    "autoLootRadius": 100.0,
+    "deliriumFogOff": false,
+    "deliriumMusicOff": false,
+    "identityEnabled": false,
+    "identityValue": "022348868257ea35c80655a8cbda50807db648930c649723da3df864b6530fd8",
+    "mapFogOff": false,
+    "maximumLifeColorEnabled": false,
+    "maximumLifeColorRgb": 65280,
+    "version": 1,
+    "weatherOff": false
+}

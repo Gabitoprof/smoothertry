@@ -1,0 +1,9 @@
+{
+  "autoInstall": false,
+  "checkOnStartup": true,
+  "customSources": [],
+  "intervalMinutes": 60,
+  "lastCheck": 1796780637,
+  "periodicCheck": true,
+  "version": 1
+}

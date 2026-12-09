@@ -1,0 +1,150 @@
+{
+ "evidence": "995ff1a4696d83b75d9bea6191f166c3305162e53ecd36d3d7b35562271b0238",
+ "format": 1,
+ "languages": [
+  "en",
+  "pt_BR",
+  "ru",
+  "th",
+  "de",
+  "fr",
+  "es",
+  "ja",
+  "ko",
+  "zh_TW"
+ ],
+ "strings": {
+  "AreaRewardRunicInscriptions": {
+   "de": "Runenform-Kombinationen",
+   "en": "Runeshape Combinations",
+   "es": "Combinaciones de formas de runas",
+   "fr": "Combinaisons de Formes runiques",
+   "ja": "ルーンシェイプの組み合わせ",
+   "ko": "룬형태 조합",
+   "pt_BR": "Combinações de Formas Rúnicas",
+   "ru": "Рунотворческие комбинации",
+   "th": "ชุดรูปอักขระ",
+   "zh_TW": "符形組合"
+  },
+  "CharacterSelectionPlayButtonText": {
+   "de": "Spielen",
+   "en": "Play",
+   "es": "Jugar",
+   "fr": "Jouer",
+   "ja": "プレイ",
+   "ko": "게임 시작",
+   "pt_BR": "Jogar",
+   "ru": "Играть",
+   "th": "เล่น",
+   "zh_TW": "開始遊戲"
+  },
+  "ItemPopupCorrupted": {
+   "de": "Verderbt",
+   "en": "Corrupted",
+   "es": "Corrupto",
+   "fr": "Corrompu",
+   "ja": "コラプト状態",
+   "ko": "타락",
+   "pt_BR": "Corrompido",
+   "ru": "Осквернено",
+   "th": "มีมลทิน",
+   "zh_TW": "已汙染"
+  },
+  "LoginScreenLogInButtonText": {
+   "de": "Anmelden",
+   "en": "Log In",
+   "es": "Conectarse",
+   "fr": "Connexion",
+   "ja": "ログイン",
+   "ko": "로그인",
+   "pt_BR": "Conectar",
+   "ru": "Войти",
+   "th": "ล็อกอิน",
+   "zh_TW": "登入"
+  },
+  "ModStatJewelAddToNotable": {
+   "de": "Bedeutende Passive Fertigkeiten im Radius gewähren auch {0}",
+   "en": "Notable Passive Skills in Radius also grant {0}",
+   "es": "Las habilidades pasivas notables dentro del radio también otorgan {0}",
+   "fr": "Les Talents éminents dans le Rayon octroient également {0}",
+   "ja": "範囲内のノータブルパッシブスキルは{0}も付与する",
+   "ko": "반경 내 주요 패시브 스킬이 {0}도 부여",
+   "pt_BR": "Habilidades passivas notáveis ao alcance também concedem {0}",
+   "ru": "Значимые пассивные умения в радиусе также дают: {0}",
+   "th": "พาสซีฟกลาง ในรัศมี มอบม็อด: {0}",
+   "zh_TW": "範圍內核心天賦也會賦予 {0}"
+  },
+  "ModStatJewelAddToSmall": {
+   "de": "Kleine Passive Fertigkeiten im Radius gewähren auch {0}",
+   "en": "Small Passive Skills in Radius also grant {0}",
+   "es": "Las habilidades pasivas pequeñas dentro del radio también otorgan {0}",
+   "fr": "Les Talents Mineurs dans le Rayon octroient également {0}",
+   "ja": "範囲内のスモールパッシブスキルは{0}も付与する",
+   "ko": "반경 내 소형 패시브 스킬이 {0}도 부여",
+   "pt_BR": "Habilidades passivas pequenas ao alcance também concedem {0}",
+   "ru": "Малые пассивные умения в радиусе также дают: {0}",
+   "th": "พาสซีฟเล็ก ในรัศมี มอบม็อด: {0}",
+   "zh_TW": "範圍內小型天賦也會賦予 {0}"
+  },
+  "OK": {
+   "de": "OK",
+   "en": "OK",
+   "es": "OK",
+   "fr": "OK",
+   "ja": "OK",
+   "ko": "확인",
+   "pt_BR": "OK",
+   "ru": "ОК",
+   "th": "ตกลง",
+   "zh_TW": "確定"
+  },
+  "RemnantRecipieAutoDescription": {
+   "de": "{0}x {1}",
+   "en": "{0}x {1}",
+   "es": "{1} x{0} ",
+   "fr": "{0}x {1}",
+   "ja": "{0}x {1}",
+   "ko": "{0}x {1}",
+   "pt_BR": "{0} {1}",
+   "ru": "{1} ({0})",
+   "th": "{0}x {1}",
+   "zh_TW": "{0}x {1}"
+  },
+  "RitualRewardWindowPrepayButton": {
+   "de": "Gegenstand aufbewahren",
+   "en": "Defer Item",
+   "es": "Reservar objeto",
+   "fr": "Différer un objet",
+   "ja": "アイテムを繰り越す",
+   "ko": "아이템 보류",
+   "pt_BR": "Adiar Item",
+   "ru": "Отложить предмет",
+   "th": "ผัดผ่อนไอเทม",
+   "zh_TW": "暫緩道具"
+  },
+  "StashPanelSearchLabel": {
+   "de": "Inhalte hervorheben",
+   "en": "Highlight Items",
+   "es": "Resaltar objetos",
+   "fr": "Recherche",
+   "ja": "アイテムをハイライトする",
+   "ko": "아이템 강조하기",
+   "pt_BR": "Destacar itens",
+   "ru": "Показать предметы",
+   "th": "ไฮไลท์ไอเทม",
+   "zh_TW": "強調物品"
+  },
+  "StashPanelTitle": {
+   "de": "Truhe",
+   "en": "Stash",
+   "es": "Alijo",
+   "fr": "Réserve",
+   "ja": "スタッシュ",
+   "ko": "보관함",
+   "pt_BR": "Baú",
+   "ru": "Тайник",
+   "th": "คลังเก็บของ",
+   "zh_TW": "倉庫"
+  }
+ }
+}

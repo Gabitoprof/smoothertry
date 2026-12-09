@@ -1,0 +1,112 @@
+{
+ "api_rvas": [
+  688272,
+  687616,
+  688544,
+  688928
+ ],
+ "format": 1,
+ "image_base": 6442450944,
+ "image_size": 1638400,
+ "layout_revision": 1,
+ "proof_revision": 1,
+ "ranges": [
+  {
+   "name": "AudioExecutable",
+   "rva": 4096,
+   "size": 1240540
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetDescription",
+   "rva": 605360,
+   "size": 358
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPath",
+   "rva": 622720,
+   "size": 259
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPath",
+   "rva": 622979,
+   "size": 175
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPath",
+   "rva": 623154,
+   "size": 54
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetVolume",
+   "rva": 633872,
+   "size": 343
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_SetVolume",
+   "rva": 665680,
+   "size": 354
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathUnwind",
+   "rva": 1395752,
+   "size": 24
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathUnwind",
+   "rva": 1395780,
+   "size": 20
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathUnwind",
+   "rva": 1395800,
+   "size": 16
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetDescriptionUnwind",
+   "rva": 1396884,
+   "size": 24
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetVolumeUnwind",
+   "rva": 1396940,
+   "size": 24
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_SetVolumeUnwind",
+   "rva": 1396968,
+   "size": 28
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetDescriptionFunctionTable",
+   "rva": 1564740,
+   "size": 12
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathFunctionTable",
+   "rva": 1565532,
+   "size": 12
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathFunctionTable",
+   "rva": 1565544,
+   "size": 12
+  },
+  {
+   "name": "FMOD_Studio_EventDescription_GetPathFunctionTable",
+   "rva": 1565556,
+   "size": 12
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_GetVolumeFunctionTable",
+   "rva": 1566096,
+   "size": 12
+  },
+  {
+   "name": "FMOD_Studio_EventInstance_SetVolumeFunctionTable",
+   "rva": 1567848,
+   "size": 12
+  }
+ ],
+ "sha256": "616f6c6d0967a97aa1548eeab51e5155b3d018637b350af1889feeed2a63ee67",
+ "timestamp": 1778630920
+}
